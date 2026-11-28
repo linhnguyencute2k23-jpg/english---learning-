@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English Park A2 – Luyện nghe, nói, đọc, viết</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F8FF;--card:#fff;--ink:#1D2B4F;--mut:#5B6784;--line:#D7E3F7;--ok:#1F9D68;--bad:#D6402F;
+--blue:#2F80ED;--coral:#E0452F;--green:#1F9D68;--amber:#F5A524;--c:var(--blue);--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121A2E;--card:#1C2742;--ink:#EAF0FF;--mut:#A5B1CE;--line:#2E3C5F;--ok:#4FD39A;--bad:#FF8A78;--blue:#5B9DFF;--coral:#E8553F;--green:#2BAE7A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121A2E;--card:#1C2742;--ink:#EAF0FF;--mut:#A5B1CE;--line:#2E3C5F;--ok:#4FD39A;--bad:#FF8A78;--blue:#5B9DFF;--coral:#E8553F;--green:#2BAE7A;color-scheme:dark}
+body[data-skill=listen]{--c:var(--blue);--on:#fff}
+body[data-skill=speak]{--c:var(--coral);--on:#fff}
+body[data-skill=read]{--c:var(--green);--on:#fff}
+body[data-skill=write]{--c:var(--amber);--on:#1D2B4F}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.6 Nunito,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3,.btn,.tab{font-family:'Baloo 2',Nunito,system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;padding:14px 20px;max-width:880px;margin:0 auto}
+.logo{font:800 28px/1 'Baloo 2',sans-serif;background:none;border:0;color:var(--ink);cursor:pointer;padding:4px}
+.logo span{color:var(--c)}
+.stars{background:var(--card);border:2px solid var(--line);border-radius:99px;padding:2px 14px;font:700 18px 'Baloo 2',sans-serif}
+nav{display:flex;gap:8px;max-width:880px;margin:0 auto;padding:0 20px;overflow-x:auto}
+.tab{flex:1;min-width:92px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px 14px 0 0;padding:6px 10px;font-size:18px;font-weight:700;cursor:pointer}
+.tab[aria-current=true]{background:var(--c);color:var(--on);border-color:var(--c)}
+main{max-width:880px;margin:0 auto;padding:0 20px 40px}
+.card{background:var(--card);border:2px solid var(--c);border-radius:0 0 22px 22px;padding:24px;margin-top:0}
+.card.home{border-color:var(--line);border-radius:22px;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:18px}
+.tile{border:0;border-radius:20px;padding:20px;text-align:left;cursor:pointer;color:var(--on);background:var(--c);font:inherit;min-height:150px}
+.tile b{display:block;font:800 26px/1.1 'Baloo 2',sans-serif}
+.tile i{font-style:normal;font-size:44px;display:block}
+.tile small{font-size:15px;opacity:.95}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px}
+h2{font-size:24px;margin:12px 0}
+.q{font-size:26px}
+p{margin:8px 0}
+.mut{color:var(--mut);font-size:16px}
+.btn{border:0;border-radius:99px;background:var(--c);color:var(--on);font-size:19px;font-weight:700;padding:8px 22px;cursor:pointer;margin:4px 6px 4px 0}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:default}
+.btn:active,.opt:active,.chip:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opt{text-align:left;font:inherit;font-weight:700;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 16px;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 22%,var(--card))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 22%,var(--card))}
+.fb{min-height:28px;font-weight:700}
+.prog{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:14px}
+.prog div{height:100%;background:var(--c);transition:width .3s}
+.passage{background:var(--bg);border-left:6px solid var(--c);border-radius:12px;padding:12px 16px;margin:8px 0 14px;max-width:70ch}
+.phrase{font:800 32px/1.25 'Baloo 2',sans-serif;margin:14px 0}
+.w-ok{color:var(--ok)}.w-bad{color:var(--bad);text-decoration:underline wavy}
+.chips{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;padding:8px;border-radius:14px;margin:8px 0}
+.chips.ans{border:2px dashed var(--line)}
+.chip{font:inherit;font-weight:700;border:2px solid var(--c);background:var(--card);color:var(--ink);border-radius:12px;padding:4px 14px;cursor:pointer;font-size:20px}
+.sub{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.sub .btn{margin:0}
+textarea{width:100%;min-height:150px;font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:12px;resize:vertical}
+.chk{list-style:none;padding:0;margin:10px 0}
+.chk li::before{content:"○ ";color:var(--mut)}
+.chk li.on{color:var(--ok);font-weight:700}
+.chk li.on::before{content:"✓ "}
+.end{text-align:center;padding:10px 0}
+.end .big{font-size:64px;line-height:1.2}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:520px){.phrase{font-size:26px}.q{font-size:22px}}
+</style>
+</head>
+<body data-skill="listen">
+<header>
+  <button class="logo" id="home" aria-label="Trang chủ">English <span>Park</span></button>
+  <div class="stars" aria-label="Số sao">⭐ <span id="stars">0</span></div>
+</header>
+<nav id="nav"></nav>
+<main id="view"></main>
+
+<script>
+const $=s=>document.querySelector(s), V=$('#view');
+const TABS=[{id:'listen',vi:'Nghe',en:'Listening',ic:'🎧',d:'Nghe câu tiếng Anh rồi chọn đáp án đúng.'},
+{id:'speak',vi:'Nói',en:'Speaking',ic:'🎤',d:'Nghe mẫu, đọc to và nhận kết quả ngay.'},
+{id:'read',vi:'Đọc',en:'Reading',ic:'📖',d:'Đọc đoạn văn ngắn và trả lời câu hỏi.'},
+{id:'write',vi:'Viết',en:'Writing',ic:'✏️',d:'Sắp xếp câu, chọn từ và viết đoạn văn.'}];
+let stars=0;
+const star=()=>{stars++;$('#stars').textContent=stars};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function speak(t,r=.85){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;speechSynthesis.speak(u)}catch(e){}}
+const wire=()=>V.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(b.dataset.say,+b.dataset.rate||.85));
+const audioBtns=t=>`<button class="btn" data-say="${t}">🔊 Nghe</button><button class="btn ghost" data-say="${t}" data-rate="0.6">🐢 Nghe chậm</button>`;
+
+/* ---------- navigation ---------- */
+$('#nav').innerHTML=TABS.map(t=>`<button class="tab" data-id="${t.id}">${t.ic} ${t.vi}</button>`).join('');
+$('#nav').onclick=e=>{const b=e.target.closest('.tab');if(b)go(b.dataset.id)};
+$('#home').onclick=()=>go('home');
+V.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)write(b.dataset.m)});
+function go(id){
+  try{speechSynthesis.cancel()}catch(e){}
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));
+  if(id==='home'){document.body.dataset.skill='listen';return home()}
+  document.body.dataset.skill=id;({listen,speak:speaking,read,write}[id])();window.scrollTo(0,0);
+}
+function home(){
+  V.innerHTML=`<section class="card home"><h1>Chào các em! 👋</h1>
+  <p>Mỗi ngày luyện một chút, em sẽ giỏi tiếng Anh hơn. Làm đúng câu đầu tiên để nhận ⭐.</p>
+  <p class="mut">Trình độ A2 · Dành cho học sinh tiểu học · Nên dùng Chrome để luyện nói</p>
+  <div class="tiles">${TABS.map(t=>`<button class="tile" data-id="${t.id}" style="--c:var(--${{listen:'blue',speak:'coral',read:'green',write:'amber'}[t.id]});--on:${t.id==='write'?'#1D2B4F':'#fff'}"><i>${t.ic}</i><b>${t.vi} · ${t.en}</b><small>${t.d}</small></button>`).join('')}</div></section>`;
+  V.querySelectorAll('.tile').forEach(b=>b.onclick=()=>go(b.dataset.id));
+}
+
+/* ---------- generic multiple-choice engine ---------- */
+function quiz(items,o={}){
+  let i=0,sc=0;
+  (function show(){
+    if(i>=items.length)return finish(`Em đúng ${sc}/${items.length} câu`,sc,items.length,()=>quiz(items,o));
+    const it=items[i];let first=true,done=false;
+    V.innerHTML=`<section class="card"><div class="prog"><div style="width:${i/items.length*100}%"></div></div>
+    <p class="mut">Câu ${i+1}/${items.length}</p>${o.top||''}${it.say?audioBtns(it.say):''}
+    <h2 class="q">${it.q}</h2><div class="opts">${it.opts.map((x,k)=>`<button class="opt" data-k="${k}">${x}</button>`).join('')}</div>
+    <p class="fb" id="fb" aria-live="polite"></p><button class="btn" id="nx" hidden>${i+1<items.length?'Câu tiếp theo':'Xem kết quả'}</button></section>`;
+    wire();
+    const btns=[...V.querySelectorAll('.opt')];
+    btns.forEach(b=>b.onclick=()=>{
+      if(done)return;const k=+b.dataset.k;
+      if(k===it.a){done=true;b.classList.add('ok');$('#fb').textContent='Chính xác! 🎉'+(it.say?' Nội dung: '+it.say:'');
+        if(first){sc++;star()}$('#nx').hidden=false;$('#nx').focus();btns.forEach(x=>x.disabled=true)}
+      else{first=false;b.classList.add('bad');b.disabled=true;$('#fb').textContent='Chưa đúng, em thử lại nhé.'}
+    });
+    $('#nx').onclick=()=>{i++;show()};
+  })();
+}
+function finish(msg,sc,n,again){
+  const r=sc/n;
+  V.innerHTML=`<section class="card"><div class="end"><div class="big">${r>=.8?'🏆':r>=.5?'🌟':'💪'}</div><h2>${msg}</h2>
+  <p>${r>=.8?'Tuyệt vời! Em làm rất tốt.':r>=.5?'Khá tốt! Luyện thêm một lần nữa nhé.':'Đừng lo, luyện lại sẽ tiến bộ!'}</p>
+  <button class="btn" id="ag">Làm lại</button><button class="btn ghost" id="hm">Chọn kỹ năng khác</button></div></section>`;
+  $('#ag').onclick=again;$('#hm').onclick=()=>go('home');
+}
+
+/* ---------- LISTENING ---------- */
+function listen(){
+  quiz([
+   {say:'Tom gets up at six thirty every morning.',q:'What time does Tom get up?',opts:['6:00','6:30','7:30'],a:1},
+   {say:'I have a cat and two dogs. They are very friendly.',q:'How many pets does the speaker have?',opts:['Two','Three','Four'],a:1},
+   {say:'Lisa is going to the library to borrow a book.',q:'Where is Lisa going?',opts:['To the zoo','To the market','To the library'],a:2},
+   {say:'It is rainy today, so we can’t play football.',q:'What is the weather like?',opts:['Sunny','Rainy','Windy'],a:1},
+   {say:'My favourite food is fried rice, but I don’t like fish.',q:'What does the speaker not like?',opts:['Rice','Fish','Eggs'],a:1}
+  ],{top:'<h1>🎧 Nghe</h1><p class="mut">Bấm “Nghe” (có thể nghe nhiều lần) rồi chọn đáp án.</p>'});
+}
+
+/* ---------- SPEAKING ---------- */
+function speaking(){
+  const P=['What is your name?','I like playing football with my friends.','Can you help me, please?','There are four people in my family.','I usually go to school by bike.','What time do you get up?'];
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition,got=new Set();let i=0;
+  const norm=s=>s.toLowerCase().replace(/[’]/g,"'").replace(/[^a-z' ]/g,'').split(/\s+/).filter(Boolean);
+  (function show(){
+    const p=P[i];
+    V.innerHTML=`<section class="card"><h1>🎤 Nói</h1><p class="mut">Câu ${i+1}/${P.length}. Nghe mẫu, sau đó bấm micro và đọc to.</p>
+    <div class="phrase" id="ph">${p}</div>${audioBtns(p)}
+    <div>${SR?'<button class="btn" id="mic">🎤 Bấm để nói</button>':`<p class="mut">Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy mở bằng Chrome, hoặc đọc to rồi tự đánh giá:</p><button class="btn" id="self">😊 Em đọc tốt</button><button class="btn ghost" id="again">🔁 Em sẽ đọc lại</button>`}</div>
+    <p class="fb" id="fb" aria-live="polite"></p>
+    <button class="btn ghost" id="pv" ${i?'':'disabled'}>Câu trước</button><button class="btn ghost" id="nx" ${i<P.length-1?'':'disabled'}>Câu sau</button></section>`;
+    wire();
+    const award=()=>{if(!got.has(i)){got.add(i);star()}};
+    $('#pv').onclick=()=>{i--;show()};$('#nx').onclick=()=>{i++;show()};
+    if(!SR){$('#self').onclick=()=>{award();$('#fb').textContent='Giỏi lắm! ⭐'};$('#again').onclick=()=>{$('#fb').textContent='Không sao, nghe mẫu rồi đọc lại nhé.'};return}
+    $('#mic').onclick=()=>{
+      try{speechSynthesis.cancel()}catch(e){}
+      const r=new SR();r.lang='en-US';r.interimResults=false;r.maxAlternatives=1;
+      $('#mic').disabled=true;$('#mic').textContent='🎙️ Đang nghe… hãy nói!';
+      r.onresult=e=>{
+        const heard=norm(e.results[0][0].transcript),tw=p.split(' ');let hit=0;
+        $('#ph').innerHTML=tw.map(w=>{const ok=heard.includes(norm(w)[0]);if(ok)hit++;return `<span class="${ok?'w-ok':'w-bad'}">${w}</span>`}).join(' ');
+        const pct=Math.round(hit/tw.length*100);
+        $('#fb').textContent=`Em đọc đúng ${pct}%. `+(pct>=80?'Tuyệt vời! ⭐':pct>=50?'Khá tốt, thử lại để hoàn hảo hơn nhé.':'Hãy nghe mẫu rồi thử lại nhé.');
+        if(pct>=80)award();
+      };
+      r.onerror=()=>{$('#fb').textContent='Không thu được âm thanh. Em hãy cho phép dùng micro rồi thử lại.'};
+      r.onend=()=>{$('#mic').disabled=false;$('#mic').textContent='🎤 Bấm để nói'};
+      try{r.start()}catch(e){$('#mic').disabled=false}
+    };
+  })();
+}
+
+/* ---------- READING ---------- */
+function read(){
+  const T='Mai lives in Vinh with her mum, dad and little brother. On Saturday, she gets up at seven o’clock. In the morning, she helps her mum in the kitchen. In the afternoon, she plays badminton with her friends in the park. On Sunday, the family visits grandma. Mai loves Sunday because grandma cooks delicious noodles.';
+  quiz([
+   {q:'Where does Mai live?',opts:['In Vinh','In Hue','In Hanoi'],a:0},
+   {q:'What does Mai do on Saturday afternoon?',opts:['She helps her mum','She plays badminton','She visits grandma'],a:1},
+   {q:'True or false: Mai has a little sister.',opts:['True','False'],a:1},
+   {q:'True or false: Grandma cooks noodles.',opts:['True','False'],a:0}
+  ],{top:`<h1>📖 Đọc</h1><div class="passage"><b>Mai’s weekend</b><p>${T}</p></div><button class="btn ghost" data-say="${T}">🔊 Nghe đọc bài</button>`});
+}
+
+/* ---------- WRITING ---------- */
+function write(mode='order'){
+  const sub=`<h1>✏️ Viết</h1><div class="sub">${[['order','Sắp xếp câu'],['gap','Chọn từ'],['free','Viết đoạn']].map(([k,v])=>`<button class="btn ${k===mode?'':'ghost'}" data-m="${k}">${v}</button>`).join('')}</div>`;
+  const bind=()=>{};
+  if(mode==='gap'){
+    quiz([
+     {q:'She ___ to school by bus.',opts:['go','goes','going'],a:1},
+     {q:'There ___ two books on the desk.',opts:['are','is','am'],a:0},
+     {q:'I ___ a sandwich now.',opts:['am eating','eat','eats'],a:0},
+     {q:'He is ___ than his brother.',opts:['taller','tall','more tall'],a:0},
+     {q:'We ___ football yesterday.',opts:['play','played','plays'],a:1}
+    ],{top:sub+'<p class="mut">Chọn từ đúng để hoàn thành câu.</p>'});
+    const o=V.querySelector('.card');bind();return;
+  }
+  if(mode==='free'){
+    V.innerHTML=`<section class="card">${sub}<h2>Write about your family.</h2>
+    <p class="mut">Gợi ý: I have… / There are… / My father is… / We like…</p>
+    <textarea id="tx" aria-label="Bài viết của em" placeholder="Viết 4–5 câu tiếng Anh ở đây"></textarea>
+    <ul class="chk" id="ck"><li>Viết ít nhất 4 câu</li><li>Mỗi câu bắt đầu bằng chữ in hoa</li><li>Mỗi câu kết thúc bằng dấu chấm, chấm hỏi hoặc chấm than</li><li>Viết ít nhất 20 từ</li></ul>
+    <p class="mut" id="wc">0 từ</p><button class="btn" id="get" disabled>Nhận sao ⭐</button></section>`;
+    bind();let got=false;
+    $('#tx').oninput=e=>{
+      const t=e.target.value.trim(),S=t.split(/(?<=[.!?])\s+/).filter(Boolean),n=t.split(/\s+/).filter(Boolean).length;
+      const c=[S.length>=4,S.length>0&&S.every(s=>/^[A-Z]/.test(s)),S.length>0&&S.every(s=>/[.!?]$/.test(s)),n>=20];
+      [...$('#ck').children].forEach((li,k)=>li.classList.toggle('on',c[k]));
+      $('#wc').textContent=n+' từ';$('#get').disabled=got||!c.every(Boolean);
+    };
+    $('#get').onclick=()=>{got=true;star();$('#get').disabled=true;$('#get').textContent='Đã nhận ⭐'};
+    return;
+  }
+  const S=['I get up at six o’clock','She likes playing the piano','We are going to the zoo today','My mother cooks dinner every evening','They don’t play football on Sunday'];
+  let i=0,sc=0;
+  (function show(){
+    if(i>=S.length)return finish(`Em đúng ${sc}/${S.length} câu`,sc,S.length,()=>{i=0;sc=0;show()});
+    let pool=shuffle(S[i].split(' ').map((w,k)=>({w,k}))),ans=[],tries=0;
+    const draw=()=>{
+      V.innerHTML=`<section class="card">${sub}<div class="prog"><div style="width:${i/S.length*100}%"></div></div>
+      <p class="mut">Câu ${i+1}/${S.length}. Bấm vào các từ để sắp xếp thành câu đúng.</p>
+      <div class="chips ans" id="an" aria-label="Câu của em">${ans.map((x,k)=>`<button class="chip" data-a="${k}">${x.w}</button>`).join('')}</div>
+      <div class="chips" id="pl">${pool.map((x,k)=>`<button class="chip" data-p="${k}">${x.w}</button>`).join('')}</div>
+      <button class="btn" id="ck" ${pool.length?'disabled':''}>Kiểm tra</button><button class="btn ghost" id="rs">Làm lại câu này</button>
+      <p class="fb" id="fb" aria-live="polite"></p></section>`;bind();
+      V.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{ans.push(pool.splice(+b.dataset.p,1)[0]);draw()});
+      V.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{pool.push(ans.splice(+b.dataset.a,1)[0]);draw()});
+      $('#rs').onclick=()=>{pool=shuffle(pool.concat(ans));ans=[];draw()};
+      $('#ck').onclick=()=>{
+        if(ans.map(x=>x.w).join(' ')===S[i]){
+          if(!tries){sc++;star()}
+          $('#fb').textContent='Chính xác! 🎉 '+S[i]+'.';speak(S[i]+'.');
+          $('#ck').textContent=i+1<S.length?'Câu tiếp theo':'Xem kết quả';$('#ck').onclick=()=>{i++;show()};
+        }else{tries++;$('#fb').textContent='Chưa đúng, em thử sắp xếp lại nhé.'}
+      };
+    };
+    draw();
+  })();
+}
+
+home();
+</script>
+</body>
+</html>
